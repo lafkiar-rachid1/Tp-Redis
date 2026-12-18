@@ -1,0 +1,15 @@
+{
+  "name": "tp-redis-products-api",
+  "version": "1.0.0",
+  "description": "API Express pour stocker des produits DummyJSON dans MongoDB et les mettre en cache avec Redis.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^7.10.1",
+    "redis": "^5.8.2"
+  }
+}
